@@ -1,11 +1,30 @@
-const menuButton = document.querySelector('.menu-toggle');
+
+// Mobile Navigation
+const menuToggle = document.querySelector('.menu-toggle');
 const nav = document.querySelector('.nav');
-menuButton.addEventListener('click', () => {
-  const isOpen = nav.classList.toggle('open');
-  menuButton.setAttribute('aria-expanded', String(isOpen));
-});
-nav.querySelectorAll('a').forEach(link => link.addEventListener('click', () => {
-  nav.classList.remove('open');
-  menuButton.setAttribute('aria-expanded', 'false');
-}));
-document.getElementById('year').textContent = new Date().getFullYear();
+
+if (menuToggle && nav) {
+    menuToggle.addEventListener('click', function () {
+        nav.classList.toggle('active');
+
+        const isOpen = nav.classList.contains('active');
+
+        menuToggle.setAttribute('aria-expanded', isOpen);
+        menuToggle.textContent = isOpen ? '✕' : '☰';
+    });
+
+    nav.querySelectorAll('a').forEach(function (link) {
+        link.addEventListener('click', function () {
+            nav.classList.remove('active');
+            menuToggle.setAttribute('aria-expanded', 'false');
+            menuToggle.textContent = '☰';
+        });
+    });
+}
+
+// Automatic Copyright Year
+const year = document.getElementById('year');
+
+if (year) {
+    year.textContent = new Date().getFullYear();
+}
