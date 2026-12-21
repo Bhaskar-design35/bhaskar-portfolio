@@ -1,1 +1,410 @@
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#0b0d10;color:#f4f4f1;font-family:"DM Sans",sans-serif}a{color:inherit;text-decoration:none}.site-header{height:82px;max-width:1180px;margin:auto;padding:0 28px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #25282d}.brand{font:700 17px "Space Grotesk",sans-serif;letter-spacing:1.5px;display:flex;align-items:center;gap:10px}.brand-mark{display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:#c8ff62;color:#10130b;font-size:18px;letter-spacing:-2px}.nav{display:flex;align-items:center;gap:34px;color:#a9adb4;font-size:13px}.nav a:hover,.text-link:hover{color:#c8ff62}.nav-cta{padding:12px 17px;border:1px solid #45494e;border-radius:30px;color:#fff}.nav-cta span,.button span,.text-link span{color:#c8ff62;margin-left:8px}.menu-toggle{display:none;background:none;border:0;color:white;font-size:25px}.section{max-width:1180px;margin:auto;padding:110px 28px}.hero{min-height:680px;display:grid;grid-template-columns:1.1fr .9fr;align-items:center;position:relative;padding-top:90px;padding-bottom:100px}.eyebrow,.section-kicker{font-size:10px;letter-spacing:2px;color:#a5abb0;font-weight:700}.status-dot{display:inline-block;width:7px;height:7px;background:#c8ff62;border-radius:50%;margin-right:8px}.hero h1,h2{font:600 clamp(48px,6vw,78px)/1.06 "Space Grotesk",sans-serif;letter-spacing:-4px;margin:25px 0}.hero h1 span,h2 span{color:#c8ff62}.hero-description{max-width:480px;color:#aeb3b8;font-size:16px;line-height:1.8}.hero-actions{display:flex;align-items:center;gap:28px;margin-top:34px}.button{display:inline-block;padding:16px 22px;border-radius:30px;font-size:13px;font-weight:700}.button-primary{background:#c8ff62;color:#10130b}.button-primary span{color:#10130b}.text-link{font-size:13px;font-weight:600}.hero-art{height:430px;max-width:440px;width:100%;justify-self:end;position:relative;display:grid;place-items:center;background:radial-gradient(circle at center,#1e2920 0,#11171a 43%,#0b0d10 72%);overflow:hidden}.art-orbit{position:absolute;border:1px solid #50613e;border-radius:50%;transform:rotate(-28deg)}.orbit-one{width:340px;height:220px}.orbit-two{width:250px;height:350px;transform:rotate(48deg);border-color:#394b36}.art-core{width:160px;height:160px;border-radius:50%;background:#c8ff62;color:#11170b;display:grid;place-items:center;font:700 76px "Space Grotesk";box-shadow:0 0 80px #c8ff6230;z-index:1}.art-core span{color:#526c2c}.art-tag{position:absolute;font-size:9px;letter-spacing:1.5px;line-height:1.5;color:#d7e0d1}.tag-top{top:52px;left:25px}.tag-bottom{bottom:48px;right:25px;text-align:right}.art-star{position:absolute;color:#c8ff62}.star-one{top:85px;right:65px;font-size:30px}.star-two{bottom:88px;left:65px;font-size:20px}.hero-foot{position:absolute;bottom:35px;left:28px;right:28px;display:flex;justify-content:space-between;color:#747a80;font-size:9px;letter-spacing:1.5px}.about{border-top:1px solid #24282b}.about-content{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:start}.about h2,.section-heading h2,.skills h2,.contact h2{font-size:clamp(42px,5vw,62px);margin-top:35px}.about-content p{color:#aeb3b8;line-height:1.8;font-size:14px}.about-content .large-copy{font-size:21px;color:#f4f4f1;line-height:1.5;margin-top:42px}.about-content .text-link{display:inline-block;margin-top:20px}.work{border-top:1px solid #24282b}.section-heading{display:flex;justify-content:space-between;align-items:end;margin-bottom:55px}.section-heading>p{max-width:300px;color:#969da3;font-size:13px;line-height:1.7}.section-heading h2{margin-bottom:0}.project-grid{display:grid;grid-template-columns:1fr 1fr;gap:42px 24px}.project-visual{height:330px;position:relative;overflow:hidden;border:1px solid #30363a}.visual-web{background:#dce2d9;padding:22px;color:#151a18}.browser-bar{height:20px;display:flex;gap:5px;border-bottom:1px solid #bbc2b9}.browser-bar i{width:5px;height:5px;border-radius:50%;background:#7d897e}.web-layout{position:relative;padding:35px 12px}.mini-label{font-size:8px;letter-spacing:2px}.web-layout b{display:block;font:600 37px/1.05 "Space Grotesk";margin-top:15px;max-width:220px}.mini-button{width:75px;height:17px;background:#c8ff62;margin-top:20px}.mini-image{position:absolute;width:125px;height:150px;right:15px;bottom:-55px;background:linear-gradient(145deg,#9aab9c,#425a50);border-radius:70px 70px 0 0}.visual-graphic{background:#d5a2f5;color:#21112d;padding:28px}.poster-small{font:700 48px/.9 "Space Grotesk";position:relative;z-index:1;letter-spacing:-3px}.poster-small em{color:#f6ff64;font-style:normal}.poster-shape{position:absolute;width:190px;height:190px;border-radius:50%;background:#6535a0;right:-30px;bottom:-50px}.poster-caption{position:absolute;bottom:20px;left:28px;font-size:9px;letter-spacing:2px}.visual-social{background:#e8c86a;display:grid;place-items:center}.social-card{width:75%;height:80%;background:#18241d;padding:25px;display:flex;flex-direction:column;justify-content:space-between;color:#e8c86a}.social-card span{font-size:10px;letter-spacing:2px}.social-card b{font:700 36px/.95 "Space Grotesk";color:#f5f1dc}.social-card small{font-size:8px;letter-spacing:1px}.visual-brand{background:#c9d8d1;color:#15231d;padding:30px}.brand-circle{width:105px;height:105px;border:1px solid #15231d;border-radius:50%;display:grid;place-content:center;text-align:center;font:700 25px "Space Grotesk";position:absolute;right:40px;top:35px}.brand-circle small{font:9px "DM Sans";letter-spacing:2px}.brand-word{position:absolute;bottom:30px;left:30px;font:700 35px/.95 "Space Grotesk";letter-spacing:-1px}.project-meta{display:flex;justify-content:space-between;align-items:start;padding-top:17px}.project-meta h3{font:600 17px "Space Grotesk";margin:0 0 6px}.project-meta p,.project-number{font-size:11px;color:#8c9399;margin:0}.work-note{font-size:11px;color:#7e858a;margin-top:30px}.skills{border-top:1px solid #24282b}.skills h2{margin-bottom:45px}.skills-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}.skill-box{border:1px solid #30363a;padding:30px;min-height:230px;position:relative}.skill-index{font-size:10px;color:#c8ff62}.skill-box h3{font:600 25px "Space Grotesk";margin:28px 0 8px}.skill-box p{font-size:13px;color:#a4abb0;line-height:1.7;max-width:350px}.skill-tags{display:flex;gap:8px;flex-wrap:wrap;margin-top:22px}.skill-tags span{border:1px solid #3b4246;padding:7px 10px;border-radius:20px;font-size:10px;color:#c1c6c9}.software{display:flex;align-items:center;gap:25px;flex-wrap:wrap;border-top:1px solid #30363a;margin-top:35px;padding-top:25px}.software span{font-size:9px;letter-spacing:1.5px;color:#8b9297;margin-right:10px}.software b{font:500 13px "Space Grotesk"}.contact{border-top:1px solid #24282b;padding-bottom:70px}.contact h2{font-size:clamp(55px,8vw,95px);margin:25px 0}.contact-copy{color:#aeb3b8;max-width:400px;line-height:1.8;font-size:14px;margin-bottom:28px}.contact-bottom{display:flex;justify-content:space-between;border-top:1px solid #30363a;margin-top:100px;padding-top:22px;color:#838a90;font-size:9px;letter-spacing:1.5px}footer{max-width:1180px;margin:auto;border-top:1px solid #24282b;padding:22px 28px;display:flex;justify-content:space-between;color:#737a80;font-size:9px;letter-spacing:1.5px}@media(max-width:760px){.site-header{height:70px}.menu-toggle{display:block}.nav{display:none;position:absolute;z-index:5;top:70px;left:0;right:0;background:#111519;padding:22px 28px;flex-direction:column;align-items:flex-start}.nav.open{display:flex}.hero{grid-template-columns:1fr;padding-top:75px;gap:40px}.hero h1{font-size:54px;letter-spacing:-3px}.hero-art{justify-self:center;height:330px}.hero-foot{font-size:7px;gap:10px}.section{padding:80px 22px}.about-content{grid-template-columns:1fr;gap:10px}.about-content .large-copy{margin-top:0}.section-heading{display:block}.section-heading>p{margin-top:25px}.project-grid,.skills-grid{grid-template-columns:1fr}.project-visual{height:290px}.software{gap:15px}.contact-bottom,footer{font-size:8px}.contact-bottom{margin-top:70px}}
+
+/* ==============================
+   GLOBAL STYLES
+============================== */
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #0b0d10;
+    color: #f4f4f1;
+    font-family: "DM Sans", sans-serif;
+    line-height: 1.7;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+/* ==============================
+   COMMON CONTAINER
+============================== */
+
+.container {
+    max-width: 1180px;
+    margin: auto;
+    padding: 0 28px;
+}
+
+section {
+    padding: 100px 0;
+}
+
+.section-title {
+    font-size: 38px;
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+.section-description {
+    color: #999da5;
+    max-width: 650px;
+    margin-bottom: 45px;
+}
+
+/* ==============================
+   HEADER / NAVIGATION
+============================== */
+
+.site-header {
+    height: 82px;
+    max-width: 1180px;
+    margin: auto;
+    padding: 0 28px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 1px solid #25282d;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: 800;
+    color: #ffffff;
+}
+
+.logo span {
+    color: #b5ff65;
+}
+
+.nav-menu {
+    display: flex;
+    gap: 32px;
+    list-style: none;
+}
+
+.nav-menu a {
+    color: #b7bbc2;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.nav-menu a:hover {
+    color: #b5ff65;
+}
+
+/* ==============================
+   HERO SECTION
+============================== */
+
+.hero {
+    min-height: 620px;
+    display: flex;
+    align-items: center;
+}
+
+.hero-content {
+    max-width: 850px;
+}
+
+.hero-tag {
+    color: #b5ff65;
+    font-size: 14px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-size: clamp(42px, 7vw, 78px);
+    line-height: 1.1;
+    font-weight: 800;
+    margin-bottom: 25px;
+}
+
+.hero h1 span {
+    color: #b5ff65;
+}
+
+.hero p {
+    color: #a4a8b0;
+    font-size: 17px;
+    max-width: 620px;
+    margin-bottom: 35px;
+}
+
+/* ==============================
+   BUTTONS
+============================== */
+
+.btn {
+    display: inline-block;
+    padding: 14px 28px;
+    background: #b5ff65;
+    color: #10130d;
+    font-weight: 700;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #ffffff;
+    transform: translateY(-3px);
+}
+
+.btn-outline {
+    display: inline-block;
+    padding: 13px 27px;
+    border: 1px solid #444951;
+    border-radius: 5px;
+    margin-left: 12px;
+    transition: 0.3s;
+}
+
+.btn-outline:hover {
+    border-color: #b5ff65;
+    color: #b5ff65;
+}
+
+/* ==============================
+   ABOUT SECTION
+============================== */
+
+.about-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    align-items: center;
+}
+
+.about-text p {
+    color: #a4a8b0;
+    margin-bottom: 18px;
+}
+
+.about-info {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    margin-top: 30px;
+}
+
+.info-box {
+    background: #14171c;
+    padding: 22px;
+    border: 1px solid #292d34;
+    border-radius: 8px;
+}
+
+.info-box h3 {
+    color: #b5ff65;
+    font-size: 24px;
+}
+
+.info-box p {
+    color: #999da5;
+    font-size: 13px;
+}
+
+/* ==============================
+   SKILLS SECTION
+============================== */
+
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.skill-card {
+    background: #14171c;
+    border: 1px solid #292d34;
+    padding: 30px;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.skill-card:hover {
+    border-color: #b5ff65;
+    transform: translateY(-5px);
+}
+
+.skill-card h3 {
+    font-size: 20px;
+    margin-bottom: 15px;
+}
+
+.skill-card p {
+    color: #a4a8b0;
+    font-size: 14px;
+}
+
+/* ==============================
+   PROJECTS SECTION
+============================== */
+
+.projects-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+}
+
+.project-card {
+    background: #14171c;
+    border: 1px solid #292d34;
+    border-radius: 10px;
+    overflow: hidden;
+    transition: 0.3s;
+}
+
+.project-card:hover {
+    transform: translateY(-6px);
+    border-color: #b5ff65;
+}
+
+.project-card img {
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+}
+
+.project-content {
+    padding: 25px;
+}
+
+.project-content h3 {
+    font-size: 21px;
+    margin-bottom: 10px;
+}
+
+.project-content p {
+    color: #a4a8b0;
+    font-size: 14px;
+    margin-bottom: 18px;
+}
+
+.project-link {
+    color: #b5ff65;
+    font-weight: 600;
+    font-size: 14px;
+}
+
+/* ==============================
+   CONTACT SECTION
+============================== */
+
+.contact-box {
+    background: #14171c;
+    border: 1px solid #292d34;
+    border-radius: 10px;
+    padding: 45px;
+    text-align: center;
+}
+
+.contact-box h2 {
+    font-size: 35px;
+    margin-bottom: 15px;
+}
+
+.contact-box p {
+    color: #a4a8b0;
+    margin-bottom: 25px;
+}
+
+.contact-details {
+    margin-top: 25px;
+    color: #b5ff65;
+}
+
+/* ==============================
+   FOOTER
+============================== */
+
+.site-footer {
+    border-top: 1px solid #25282d;
+    padding: 30px 20px;
+    text-align: center;
+    color: #858991;
+    font-size: 13px;
+}
+
+/* ==============================
+   RESPONSIVE DESIGN
+============================== */
+
+@media (max-width: 768px) {
+
+    .site-header {
+        height: auto;
+        padding: 22px;
+        flex-direction: column;
+        gap: 18px;
+    }
+
+    .nav-menu {
+        gap: 15px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    section {
+        padding: 70px 0;
+    }
+
+    .hero {
+        min-height: 500px;
+    }
+
+    .about-grid,
+    .skills-grid,
+    .projects-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .about-info {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .section-title {
+        font-size: 30px;
+    }
+
+    .project-card img {
+        height: 220px;
+    }
+
+    .contact-box {
+        padding: 30px 20px;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .container {
+        padding: 0 18px;
+    }
+
+    .nav-menu {
+        gap: 12px;
+    }
+
+    .nav-menu a {
+        font-size: 12px;
+    }
+
+    .hero h1 {
+        font-size: 42px;
+    }
+
+    .about-info {
+        grid-template-columns: 1fr;
+    }
+
+    .btn-outline {
+        margin: 12px 0 0;
+    }
+}
