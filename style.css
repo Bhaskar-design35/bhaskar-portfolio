@@ -17,6 +17,7 @@ body {
     background: #0b0d10;
     color: #f4f4f1;
     font-family: "DM Sans", sans-serif;
+    overflow-x: hidden;
 }
 
 a {
@@ -26,6 +27,7 @@ a {
 
 img {
     max-width: 100%;
+    display: block;
 }
 
 
@@ -342,13 +344,14 @@ h2 span {
 
 .work {
     border-top: 1px solid #24282b;
+    overflow: hidden;
 }
 
 .section-heading {
     display: flex;
     justify-content: space-between;
     align-items: end;
-    margin-bottom: 55px;
+    margin-bottom: 45px;
 }
 
 .section-heading > p {
@@ -362,18 +365,94 @@ h2 span {
     margin-bottom: 0;
 }
 
-.project-grid {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 42px 24px;
+
+/* ==============================
+   PORTFOLIO CATEGORIES
+============================== */
+
+.portfolio-category {
+    width: 100%;
+    margin-bottom: 110px;
 }
+
+.portfolio-category:last-child {
+    margin-bottom: 0;
+}
+
+.graphic-category {
+    padding-top: 20px;
+}
+
+.portfolio-category .section-heading {
+    margin-bottom: 45px;
+}
+
+
+/* ==============================
+   INFINITE SLIDER
+============================== */
+
+.portfolio-slider {
+    width: 100%;
+    overflow: hidden;
+    position: relative;
+}
+
+.portfolio-track {
+    display: flex;
+    width: max-content;
+    animation: portfolioSlide 35s linear infinite;
+    will-change: transform;
+}
+
+/* Each group contains 3 project cards */
+
+.portfolio-group {
+    display: flex;
+    flex: 0 0 auto;
+    width: max-content;
+    gap: 22px;
+    padding-right: 22px;
+}
+
+/* Each project card */
+
+.portfolio-group .project-card {
+    flex: 0 0 350px;
+    min-width: 0;
+}
+
+/* Infinite animation */
+
+@keyframes portfolioSlide {
+
+    from {
+        transform: translateX(0);
+    }
+
+    to {
+        transform: translateX(-50%);
+    }
+
+}
+
+/* Pause animation on hover */
+
+.portfolio-slider:hover .portfolio-track {
+    animation-play-state: paused;
+}
+
+
+/* ==============================
+   PROJECT VISUAL
+============================== */
 
 .project-card {
     min-width: 0;
 }
 
 .project-visual {
-    height: 330px;
+    height: 300px;
     position: relative;
     overflow: hidden;
     border: 1px solid #30363a;
@@ -385,7 +464,7 @@ h2 span {
 ============================== */
 
 .project-screenshot {
-    height: 330px;
+    height: 300px;
     position: relative;
     overflow: hidden;
     background: #171a20;
@@ -396,6 +475,7 @@ h2 span {
     display: block;
     width: 100%;
     height: 100%;
+    max-width: none;
     object-fit: cover;
     object-position: top center;
     transition: transform .6s ease, opacity .4s ease;
@@ -436,68 +516,10 @@ h2 span {
     background: #ffffff;
 }
 
-.project-screenshot img {
-    cursor: pointer;
-}
-
 
 /* ==============================
    GRAPHIC DESIGN CARDS
 ============================== */
-
-.visual-web {
-    background: #dce2d9;
-    padding: 22px;
-    color: #151a18;
-}
-
-.browser-bar {
-    height: 20px;
-    display: flex;
-    gap: 5px;
-    border-bottom: 1px solid #bbc2b9;
-}
-
-.browser-bar i {
-    width: 5px;
-    height: 5px;
-    border-radius: 50%;
-    background: #7d897e;
-}
-
-.web-layout {
-    position: relative;
-    padding: 35px 12px;
-}
-
-.mini-label {
-    font-size: 8px;
-    letter-spacing: 2px;
-}
-
-.web-layout b {
-    display: block;
-    font: 600 37px/1.05 "Space Grotesk";
-    margin-top: 15px;
-    max-width: 220px;
-}
-
-.mini-button {
-    width: 75px;
-    height: 17px;
-    background: #c8ff62;
-    margin-top: 20px;
-}
-
-.mini-image {
-    position: absolute;
-    width: 125px;
-    height: 150px;
-    right: 15px;
-    bottom: -55px;
-    background: linear-gradient(145deg, #9aab9c, #425a50);
-    border-radius: 70px 70px 0 0;
-}
 
 .visual-graphic {
     background: #d5a2f5;
@@ -535,6 +557,18 @@ h2 span {
     letter-spacing: 2px;
 }
 
+.graphic-third {
+    background: linear-gradient(135deg, #293b50, #a34e39);
+    color: #fff;
+}
+
+.graphic-third .poster-shape {
+    background: #c8ff62;
+}
+
+
+/* SOCIAL MEDIA DESIGN */
+
 .visual-social {
     background: #e8c86a;
     display: grid;
@@ -567,39 +601,6 @@ h2 span {
     letter-spacing: 1px;
 }
 
-.visual-brand {
-    background: #c9d8d1;
-    color: #15231d;
-    padding: 30px;
-}
-
-.brand-circle {
-    width: 105px;
-    height: 105px;
-    border: 1px solid #15231d;
-    border-radius: 50%;
-    display: grid;
-    place-content: center;
-    text-align: center;
-    font: 700 25px "Space Grotesk";
-    position: absolute;
-    right: 40px;
-    top: 35px;
-}
-
-.brand-circle small {
-    font: 9px "DM Sans";
-    letter-spacing: 2px;
-}
-
-.brand-word {
-    position: absolute;
-    bottom: 30px;
-    left: 30px;
-    font: 700 35px/.95 "Space Grotesk";
-    letter-spacing: -1px;
-}
-
 
 /* ==============================
    PROJECT DETAILS
@@ -622,13 +623,6 @@ h2 span {
     font-size: 11px;
     color: #8c9399;
     margin: 0;
-}
-
-.work-note {
-    font-size: 11px;
-    color: #7e858a;
-    margin-top: 30px;
-    line-height: 1.7;
 }
 
 
@@ -782,17 +776,19 @@ footer {
         height: 350px;
     }
 
-    .project-screenshot {
-        height: 280px;
-    }
-
-    .project-grid {
-        gap: 35px 18px;
-    }
-
     .nav {
         gap: 20px;
     }
+
+    .portfolio-group .project-card {
+        flex-basis: 300px;
+    }
+
+    .project-visual,
+    .project-screenshot {
+        height: 270px;
+    }
+
 }
 
 
@@ -872,14 +868,27 @@ footer {
         margin-top: 25px;
     }
 
-    .project-grid,
-    .skills-grid {
-        grid-template-columns: 1fr;
+    /* Show one card on mobile */
+
+    .portfolio-group .project-card {
+        flex-basis: calc(100vw - 44px);
     }
 
-    .project-visual,
-    .project-screenshot {
-        height: 290px;
+    .portfolio-group {
+        gap: 16px;
+        padding-right: 16px;
+    }
+
+    .portfolio-track {
+        animation-duration: 25s;
+    }
+
+    .portfolio-category {
+        margin-bottom: 75px;
+    }
+
+    .skills-grid {
+        grid-template-columns: 1fr;
     }
 
     .software {
@@ -918,11 +927,6 @@ footer {
         letter-spacing: .5px;
     }
 
-    .project-visual,
-    .project-screenshot {
-        height: 240px;
-    }
-
     .project-meta h3 {
         font-size: 15px;
     }
@@ -935,6 +939,23 @@ footer {
     footer {
         gap: 12px;
         flex-wrap: wrap;
+    }
+
+}
+
+
+/* ==============================
+   REDUCED MOTION ACCESSIBILITY
+============================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .portfolio-track {
+        animation: none;
+    }
+
+    html {
+        scroll-behavior: auto;
     }
 
 }
