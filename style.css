@@ -417,7 +417,7 @@ img {
   transition: border-color 0.3s ease, transform 0.3s ease;
 }
 
-.owl-carousel .owl-item img {
+.project-visual project-screenshot .owl-carousel .owl-item img {
    min-height: 430px;
 
 .project-card:hover {
