@@ -499,6 +499,16 @@ img {
   font-size: 14px;
 }
 
+   /* Parent section */
+.project-card {
+    margin-top: 20px;
+}
+
+/* Individual text */
+.project-type {
+    margin-top: 20px;
+}
+
 /* ==============================
    GRAPHIC DESIGN ARTWORK
 ============================== */
