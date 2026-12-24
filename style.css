@@ -402,6 +402,7 @@ img {
     border: 1px solid var(--border);
     border-radius: 7px;
     transition: border-color 0.3s ease;
+   margin-left:2px;
 }
 
 .portfolio-carousel .project-card:hover {
