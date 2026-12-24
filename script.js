@@ -9,6 +9,99 @@ document.addEventListener("DOMContentLoaded", function () {
     const nav = document.querySelector(".nav");
 
     if (menuButton && nav) {
+document.addEventListener("DOMContentLoaded", function () {
+
+    /* ==============================
+       MOBILE MENU
+    ============================== */
+
+    const menuButton = document.querySelector(".menu-toggle");
+    const nav = document.querySelector(".nav");
+
+    if (menuButton && nav) {
+        menuButton.addEventListener("click", function () {
+            const isOpen = nav.classList.toggle("open");
+            menuButton.setAttribute("aria-expanded", String(isOpen));
+        });
+
+        nav.querySelectorAll("a").forEach(function (link) {
+            link.addEventListener("click", function () {
+                nav.classList.remove("open");
+                menuButton.setAttribute("aria-expanded", "false");
+            });
+        });
+    }
+
+    /* ==============================
+       FOOTER YEAR
+    ============================== */
+
+    const yearElement = document.getElementById("year");
+
+    if (yearElement) {
+        yearElement.textContent = new Date().getFullYear();
+    }
+
+});
+
+
+/* ==============================
+   WEBSITE & GRAPHIC DESIGN SLIDERS
+============================== */
+
+function initializePortfolioCarousels() {
+
+    if (
+        typeof jQuery === "undefined" ||
+        typeof jQuery.fn.owlCarousel !== "function"
+    ) {
+        return;
+    }
+
+    jQuery(".portfolio-carousel").each(function () {
+
+        const carousel = jQuery(this);
+
+        if (carousel.hasClass("owl-loaded")) {
+            return;
+        }
+
+        carousel.owlCarousel({
+            items: 3,
+            loop: true,
+            margin: 20,
+            nav: true,
+            dots: true,
+            autoplay: true,
+            autoplayTimeout: 3500,
+            autoplaySpeed: 800,
+            smartSpeed: 800,
+            slideBy: 1,
+            autoplayHoverPause: true,
+            navText: ["‹", "›"],
+
+            responsive: {
+                0: {
+                    items: 1
+                },
+                600: {
+                    items: 2
+                },
+                1000: {
+                    items: 3
+                }
+            }
+        });
+
+    });
+}
+
+if (document.readyState === "complete") {
+    initializePortfolioCarousels();
+} else {
+    window.addEventListener("load", initializePortfolioCarousels);
+}
+
 
         menuButton.addEventListener("click", function () {
 
