@@ -1,3 +1,4 @@
+```css
 /* ==============================
    GLOBAL
 ============================== */
@@ -12,14 +13,6 @@ html {
   scroll-behavior: smooth;
 }
 
-body {
-  background: #0b0d10;
-  color: #f4f4f1;
-  font-family: "DM Sans", sans-serif;
-  line-height: 1.6;
-  overflow-x: hidden;
-}
-
 :root {
   --bg: #0b0d10;
   --card: #14171c;
@@ -27,6 +20,14 @@ body {
   --muted: #969ba3;
   --line: #292d34;
   --accent: #c8ff62;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: "DM Sans", sans-serif;
+  line-height: 1.6;
+  overflow-x: hidden;
 }
 
 a {
@@ -101,17 +102,17 @@ img {
 }
 
 .logo {
-   display: inline-flex;
-    align-items: center;
-    width: auto;
-    min-width: 200px;
-    white-space: nowrap;
-    overflow: visible;
-    font-family: "Space Grotesk", sans-serif;
-    font-size: 32px;
-    font-weight: 700;
-    color: #ffffff;
-    text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  width: auto;
+  min-width: 200px;
+  white-space: nowrap;
+  overflow: visible;
+  font-family: "Space Grotesk", sans-serif;
+  font-size: 32px;
+  font-weight: 700;
+  color: #ffffff;
+  text-decoration: none;
 }
 
 .logo span {
@@ -425,9 +426,6 @@ img {
   transition: border-color 0.3s ease, transform 0.3s ease;
 }
 
-.project-visual project-screenshot .owl-carousel .owl-item img {
-   min-height: 430px;
-
 .project-card:hover {
   border-color: #687c45;
   transform: translateY(-5px);
@@ -499,14 +497,14 @@ img {
   font-size: 14px;
 }
 
-   /* Parent section */
+/* PROJECT TEXT SPACING */
+
 .project-card {
-    margin-top: 20px;
+  margin-top: 20px;
 }
 
-/* Individual text */
 .project-type {
-    margin-top: 20px;
+  margin-top: 20px;
 }
 
 /* ==============================
@@ -744,6 +742,11 @@ img {
     height: 70px;
   }
 
+  .logo {
+    min-width: 0;
+    font-size: 27px;
+  }
+
   .menu-toggle {
     display: block;
   }
@@ -843,7 +846,10 @@ img {
   }
 }
 
-/* Respect reduced-motion preference */
+/* ==============================
+   REDUCED MOTION
+============================== */
+
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
@@ -855,3 +861,4 @@ img {
     transition-duration: 0.01ms !important;
   }
 }
+```
