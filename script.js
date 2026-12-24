@@ -1,75 +1,79 @@
-```javascript
+
 document.addEventListener("DOMContentLoaded", function () {
 
-  /* ==============================
-     MOBILE MENU
-  ============================== */
+    /* ==============================
+       MOBILE MENU
+    ============================== */
 
-  const menuButton = document.querySelector(".menu-toggle");
-  const nav = document.querySelector(".nav");
+    const menuButton = document.querySelector(".menu-toggle");
+    const nav = document.querySelector(".nav");
 
-  if (menuButton && nav) {
+    if (menuButton && nav) {
 
-    menuButton.addEventListener("click", function () {
+        menuButton.addEventListener("click", function () {
 
-      const isOpen = nav.classList.toggle("open");
+            const isOpen = nav.classList.toggle("open");
 
-      menuButton.setAttribute("aria-expanded", String(isOpen));
+            menuButton.setAttribute("aria-expanded", String(isOpen));
 
-      menuButton.setAttribute(
-        "aria-label",
-        isOpen ? "Close menu" : "Open menu"
-      );
+            menuButton.setAttribute(
+                "aria-label",
+                isOpen ? "Close menu" : "Open menu"
+            );
 
-      menuButton.textContent = isOpen ? "✕" : "☰";
+            menuButton.textContent = isOpen ? "✕" : "☰";
 
-    });
+        });
 
-    // Close menu after clicking a navigation link
+        // Close menu after clicking navigation links
 
-    nav.querySelectorAll("a").forEach(function (link) {
+        nav.querySelectorAll("a").forEach(function (link) {
 
-      link.addEventListener("click", function () {
+            link.addEventListener("click", function () {
 
-        nav.classList.remove("open");
+                nav.classList.remove("open");
 
-        menuButton.setAttribute("aria-expanded", "false");
-        menuButton.setAttribute("aria-label", "Open menu");
+                menuButton.setAttribute("aria-expanded", "false");
+                menuButton.setAttribute("aria-label", "Open menu");
 
-        menuButton.textContent = "☰";
+                menuButton.textContent = "☰";
 
-      });
+            });
 
-    });
+        });
 
-  }
-
-
-  /* ==============================
-     FOOTER YEAR
-  ============================== */
-
-  const yearElement = document.getElementById("year");
-
-  if (yearElement) {
-
-    yearElement.textContent = new Date().getFullYear();
-
-  }
+    }
 
 
-  /* ==============================
-     OWL CAROUSEL
-  ============================== */
+    /* ==============================
+       FOOTER YEAR
+    ============================== */
 
-  function initializeCarousels() {
+    const yearElement = document.getElementById("year");
+
+    if (yearElement) {
+
+        yearElement.textContent = new Date().getFullYear();
+
+    }
+
+
+});
+
+
+/* ==============================
+   OWL CAROUSEL
+   WEBSITE + GRAPHIC DESIGN
+============================== */
+
+window.addEventListener("load", function () {
 
     // Check jQuery
 
     if (typeof jQuery === "undefined") {
 
-      console.error("jQuery is not loaded.");
-      return;
+        console.error("jQuery is not loaded.");
+        return;
 
     }
 
@@ -77,89 +81,95 @@ document.addEventListener("DOMContentLoaded", function () {
 
     if (typeof jQuery.fn.owlCarousel !== "function") {
 
-      console.error("Owl Carousel is not loaded.");
-      return;
-
-    }
-
-    // Select all portfolio carousels
-
-    const carousels = jQuery(".portfolio-carousel");
-
-    if (!carousels.length) {
-      return;
-    }
-
-    // Initialize each carousel separately
-
-    carousels.each(function () {
-
-      const carousel = jQuery(this);
-
-      // Prevent duplicate initialization
-
-      if (carousel.hasClass("owl-loaded")) {
+        console.error("Owl Carousel is not loaded.");
         return;
-      }
 
-      carousel.owlCarousel({
+    }
 
-        loop: true,
 
-        margin: 20,
+    // Initialize all portfolio carousels
 
-        nav: true,
+    jQuery(".portfolio-carousel").each(function () {
 
-        dots: true,
+        const carousel = jQuery(this);
 
-        autoplay: true,
+        // Prevent duplicate initialization
 
-        autoplayTimeout: 3500,
-
-        autoplaySpeed: 800,
-
-        autoplayHoverPause: true,
-
-        smartSpeed: 800,
-
-        slideBy: 1,
-
-        navText: [
-          "‹",
-          "›"
-        ],
-
-        responsive: {
-
-          0: {
-            items: 1,
-            margin: 15
-          },
-
-          600: {
-            items: 2,
-            margin: 18
-          },
-
-          1000: {
-            items: 3,
-            margin: 20
-          }
-
+        if (carousel.hasClass("owl-loaded")) {
+            return;
         }
 
-      });
+
+        carousel.owlCarousel({
+
+            // Desktop settings
+
+            items: 3,
+
+            loop: true,
+
+            margin: 20,
+
+            nav: true,
+
+            dots: true,
+
+
+            // Automatic sliding
+
+            autoplay: true,
+
+            autoplayTimeout: 3500,
+
+            autoplaySpeed: 800,
+
+            autoplayHoverPause: true,
+
+
+            // Sliding animation
+
+            smartSpeed: 800,
+
+            slideBy: 1,
+
+
+            // Navigation arrows
+
+            navText: [
+                "‹",
+                "›"
+            ],
+
+
+            // Responsive settings
+
+            responsive: {
+
+                // Mobile
+
+                0: {
+                    items: 1,
+                    margin: 15
+                },
+
+                // Tablet
+
+                600: {
+                    items: 2,
+                    margin: 18
+                },
+
+                // Desktop
+
+                1000: {
+                    items: 3,
+                    margin: 20
+                }
+
+            }
+
+        });
 
     });
 
-  }
-
-
-  /* ==============================
-     START CAROUSEL
-  ============================== */
-
-  initializeCarousels();
-
 });
-```
