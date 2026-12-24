@@ -1,3 +1,4 @@
+```javascript
 document.addEventListener("DOMContentLoaded", function () {
 
   /* ==============================
@@ -14,6 +15,7 @@ document.addEventListener("DOMContentLoaded", function () {
       const isOpen = nav.classList.toggle("open");
 
       menuButton.setAttribute("aria-expanded", String(isOpen));
+
       menuButton.setAttribute(
         "aria-label",
         isOpen ? "Close menu" : "Open menu"
@@ -22,6 +24,8 @@ document.addEventListener("DOMContentLoaded", function () {
       menuButton.textContent = isOpen ? "✕" : "☰";
 
     });
+
+    // Close menu after clicking a navigation link
 
     nav.querySelectorAll("a").forEach(function (link) {
 
@@ -48,7 +52,9 @@ document.addEventListener("DOMContentLoaded", function () {
   const yearElement = document.getElementById("year");
 
   if (yearElement) {
+
     yearElement.textContent = new Date().getFullYear();
+
   }
 
 
@@ -56,51 +62,104 @@ document.addEventListener("DOMContentLoaded", function () {
      OWL CAROUSEL
   ============================== */
 
-  if (typeof jQuery !== "undefined" && jQuery.fn.owlCarousel) {
+  function initializeCarousels() {
 
-    jQuery(".portfolio-carousel").owlCarousel({
+    // Check jQuery
 
-      loop: true,
-      margin: 20,
-      nav: true,
-      dots: true,
+    if (typeof jQuery === "undefined") {
 
-      autoplay: true,
-      autoplayTimeout: 3500,
-      autoplaySpeed: 800,
-      autoplayHoverPause: true,
+      console.error("jQuery is not loaded.");
+      return;
 
-      smartSpeed: 800,
-      slideBy: 1,
+    }
 
-      navText: [
-        "‹",
-        "›"
-      ],
+    // Check Owl Carousel
 
-      responsive: {
+    if (typeof jQuery.fn.owlCarousel !== "function") {
 
-        0: {
-          items: 1,
-          margin: 15
-        },
+      console.error("Owl Carousel is not loaded.");
+      return;
 
-        600: {
-          items: 2,
-          margin: 18
-        },
+    }
 
-        1000: {
-          items: 3,
-          margin: 20
+    // Select all portfolio carousels
+
+    const carousels = jQuery(".portfolio-carousel");
+
+    if (!carousels.length) {
+      return;
+    }
+
+    // Initialize each carousel separately
+
+    carousels.each(function () {
+
+      const carousel = jQuery(this);
+
+      // Prevent duplicate initialization
+
+      if (carousel.hasClass("owl-loaded")) {
+        return;
+      }
+
+      carousel.owlCarousel({
+
+        loop: true,
+
+        margin: 20,
+
+        nav: true,
+
+        dots: true,
+
+        autoplay: true,
+
+        autoplayTimeout: 3500,
+
+        autoplaySpeed: 800,
+
+        autoplayHoverPause: true,
+
+        smartSpeed: 800,
+
+        slideBy: 1,
+
+        navText: [
+          "‹",
+          "›"
+        ],
+
+        responsive: {
+
+          0: {
+            items: 1,
+            margin: 15
+          },
+
+          600: {
+            items: 2,
+            margin: 18
+          },
+
+          1000: {
+            items: 3,
+            margin: 20
+          }
+
         }
 
-      }
+      });
 
     });
 
-  } else {
-    console.error("Owl Carousel or jQuery could not be loaded.");
   }
 
+
+  /* ==============================
+     START CAROUSEL
+  ============================== */
+
+  initializeCarousels();
+
 });
+```
