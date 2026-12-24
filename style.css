@@ -826,6 +826,69 @@ img {
 }
 
 
+
+/* HORIZONTAL ROW CAROUSEL */
+
+.portfolio-carousel {
+    display: block !important;
+    width: 100%;
+}
+
+.portfolio-carousel .owl-stage {
+    display: flex;
+    align-items: stretch;
+}
+
+.portfolio-carousel .owl-item {
+    display: flex;
+    flex-shrink: 0;
+}
+
+.portfolio-carousel .project-card {
+    width: 100%;
+    height: 100%;
+}
+
+/* FULL WEBSITE SCREENSHOTS */
+
+.project-screenshot {
+    width: 100%;
+    height: auto;
+    overflow: hidden;
+    background: #20242b;
+}
+
+.project-screenshot img {
+    display: block;
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+}
+
+/* CAROUSEL NAVIGATION */
+
+.portfolio-carousel .owl-nav {
+    text-align: right;
+    margin-top: 20px;
+}
+
+.portfolio-carousel .owl-nav button {
+    width: 38px;
+    height: 38px;
+    margin-left: 8px;
+    border: 1px solid #444 !important;
+    border-radius: 50%;
+    color: #fff !important;
+    font-size: 22px !important;
+}
+
+.portfolio-carousel .owl-dots {
+    text-align: center;
+    margin-top: 15px;
+}
+
+
+
 /* ==============================
    RESPONSIVE - TABLET
 ============================== */
