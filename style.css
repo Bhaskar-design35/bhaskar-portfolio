@@ -884,6 +884,48 @@ img {
     color: #c5f36b;
 }
 
+.contact-details {
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    gap: 60px;
+    margin-top: 30px;
+    flex-wrap: wrap;
+}
+
+.contact-item {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.contact-item span {
+    color: #c5f36b;
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+}
+
+.contact-item a {
+    color: #fff;
+    font-size: 16px;
+    text-decoration: none;
+    transition: color 0.3s ease;
+    overflow-wrap: anywhere;
+}
+
+.contact-item a:hover {
+    color: #c5f36b;
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+    .contact-details {
+        flex-direction: column;
+        gap: 22px;
+    }
+}
+
 
 /* ========================================
    FOOTER
