@@ -891,6 +891,7 @@ img {
     gap: 60px;
     margin-top: 30px;
     flex-wrap: wrap;
+   justify-content: center;
 }
 
 .contact-item {
