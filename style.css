@@ -1,4 +1,4 @@
-
+```css
 /* ========================================
    GLOBAL
 ======================================== */
@@ -117,6 +117,11 @@ img {
     gap: 50px;
 }
 
+.hero-content {
+    position: relative;
+    z-index: 2;
+}
+
 .eyebrow {
     color: var(--accent);
     font-size: 12px;
@@ -188,73 +193,116 @@ img {
 
 
 /* ========================================
-   HERO ART
+   HERO PROFILE IMAGE
 ======================================== */
 
 .hero-art {
-    min-height: 390px;
+    min-height: 480px;
     position: relative;
     display: flex;
     justify-content: center;
     align-items: center;
+    isolation: isolate;
 }
 
-.art-circle {
-    width: 300px;
-    height: 300px;
+.hero-image-glow {
+    position: absolute;
+    width: 390px;
+    height: 390px;
     border-radius: 50%;
-    background: linear-gradient(135deg, #c5f36b, #6f9d36);
-    opacity: 0.9;
-    position: absolute;
+    background: radial-gradient(
+        circle,
+        rgba(197, 243, 107, 0.20) 0%,
+        rgba(197, 243, 107, 0.07) 50%,
+        transparent 75%
+    );
+    z-index: -1;
 }
 
-.art-card {
-    width: 270px;
-    height: 320px;
-    padding: 35px;
-    background: #171b20;
-    border: 1px solid #444b3b;
+.hero-image-frame {
     position: relative;
-    z-index: 2;
-    transform: rotate(-7deg);
-    display: flex;
-    flex-direction: column;
-    justify-content: space-between;
-    box-shadow: 0 25px 60px rgba(0,0,0,0.4);
+    width: 340px;
+    height: 410px;
+    padding: 9px;
+    border-radius: 180px 180px 35px 35px;
+
+    background: linear-gradient(
+        145deg,
+        #c5f36b,
+        #353b32 45%,
+        #171a18
+    );
+
+    box-shadow:
+        0 25px 70px rgba(0, 0, 0, 0.45),
+        0 0 45px rgba(197, 243, 107, 0.12);
+
+    overflow: hidden;
+    transform: rotate(2deg);
+    transition: transform 0.4s ease;
 }
 
-.art-symbol {
-    color: var(--accent);
-    font-size: 65px;
+.hero-image-frame:hover {
+    transform: rotate(0deg) translateY(-6px);
 }
 
-.art-card p {
-    font-family: "Space Grotesk", sans-serif;
-    font-size: 34px;
-    line-height: 1.1;
-    font-weight: 700;
+.hero-profile-image {
+    width: 100%;
+    height: 100%;
+    max-width: none;
+    display: block;
+    object-fit: cover;
+    object-position: center top;
+    border-radius: 175px 175px 28px 28px;
 }
 
-.art-small {
-    color: var(--muted);
-    font-size: 9px;
-    letter-spacing: 2px;
-}
-
-.art-decoration {
+.hero-decoration {
     position: absolute;
     color: var(--accent);
-    font-size: 40px;
+    font-size: 35px;
+    z-index: 2;
 }
 
-.decoration-one {
-    top: 20px;
+.hero-decoration-one {
+    top: 55px;
     right: 35px;
 }
 
-.decoration-two {
-    bottom: 20px;
-    left: 35px;
+.hero-decoration-two {
+    bottom: 95px;
+    left: 25px;
+    font-size: 28px;
+}
+
+.hero-image-caption {
+    position: absolute;
+    bottom: 25px;
+    right: 5px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 13px 20px;
+
+    background: #171a18;
+    border: 1px solid #343b30;
+    border-radius: 30px;
+
+    color: #f4f4f1;
+    font-size: 11px;
+    letter-spacing: 1.5px;
+    font-weight: 600;
+
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+    z-index: 3;
+}
+
+.caption-dot {
+    width: 8px;
+    height: 8px;
+    flex-shrink: 0;
+    background: var(--accent);
+    border-radius: 50%;
+    box-shadow: 0 0 10px var(--accent);
 }
 
 
@@ -378,9 +426,6 @@ img {
     position: relative;
 }
 
-/* Equal-height carousel items.
-   Owl Carousel controls the item widths. */
-
 .portfolio-carousel .owl-stage {
     display: flex;
     align-items: stretch;
@@ -402,7 +447,7 @@ img {
     border: 1px solid var(--border);
     border-radius: 7px;
     transition: border-color 0.3s ease;
-   margin-left:2px;
+    margin-left: 2px;
 }
 
 .portfolio-carousel .project-card:hover {
@@ -776,6 +821,20 @@ img {
         font-size: 58px;
     }
 
+    .hero-art {
+        min-height: 420px;
+    }
+
+    .hero-image-frame {
+        width: 300px;
+        height: 360px;
+    }
+
+    .hero-image-glow {
+        width: 340px;
+        height: 340px;
+    }
+
     .project-screenshot,
     .graphic-art {
         height: 280px;
@@ -847,17 +906,32 @@ img {
     }
 
     .hero-art {
-        min-height: 330px;
+        min-height: 370px;
+        margin-top: 15px;
     }
 
-    .art-circle {
-        width: 245px;
-        height: 245px;
+    .hero-image-frame {
+        width: 260px;
+        height: 320px;
     }
 
-    .art-card {
-        width: 220px;
-        height: 270px;
+    .hero-image-glow {
+        width: 300px;
+        height: 300px;
+    }
+
+    .hero-decoration-one {
+        right: 15px;
+    }
+
+    .hero-decoration-two {
+        left: 10px;
+    }
+
+    .hero-image-caption {
+        right: 0;
+        bottom: 10px;
+        font-size: 10px;
     }
 
     .section-heading {
@@ -941,6 +1015,16 @@ img {
         font-size: 35px;
     }
 
+    .hero-image-frame {
+        width: 235px;
+        height: 290px;
+    }
+
+    .hero-image-glow {
+        width: 270px;
+        height: 270px;
+    }
+
     .project-screenshot {
         height: 260px;
     }
@@ -960,3 +1044,4 @@ img {
     }
 
 }
+```
