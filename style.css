@@ -305,6 +305,113 @@ img {
     box-shadow: 0 0 10px var(--accent);
 }
 
+/* HERO IMAGE DESIGN */
+.hero-art {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    isolation: isolate;
+}
+
+/* Background glow */
+.hero-image-glow {
+    position: absolute;
+    width: 420px;
+    height: 420px;
+    background: radial-gradient(
+        circle,
+        rgba(197, 243, 107, 0.22),
+        rgba(197, 243, 107, 0.06) 50%,
+        transparent 72%
+    );
+    border-radius: 50%;
+    filter: blur(12px);
+    z-index: -2;
+}
+
+/* Abstract background circle */
+.hero-art::before {
+    content: "";
+    position: absolute;
+    width: 370px;
+    height: 370px;
+    border: 1px solid rgba(197, 243, 107, 0.35);
+    border-radius: 50%;
+    z-index: -1;
+}
+
+/* Decorative gradient shape */
+.hero-art::after {
+    content: "";
+    position: absolute;
+    width: 150px;
+    height: 150px;
+    right: 0;
+    top: 8%;
+    background: linear-gradient(135deg, #c5f36b, #526c2b);
+    border-radius: 35% 65% 60% 40%;
+    opacity: 0.16;
+    filter: blur(2px);
+    z-index: -1;
+}
+
+/* Profile image frame */
+.hero-image-frame {
+    position: relative;
+    width: 340px;
+    height: 410px;
+    padding: 8px;
+    border-radius: 180px 180px 25px 25px;
+    background: linear-gradient(145deg, #c5f36b, #343d29, #171a18);
+    box-shadow: 0 25px 70px rgba(0,0,0,0.4);
+}
+
+.hero-profile-image {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+    object-position: center top;
+    border-radius: 175px 175px 20px 20px;
+}
+
+/* Floating decorations */
+.hero-decoration {
+    position: absolute;
+    color: #c5f36b;
+    z-index: 2;
+}
+
+.hero-decoration-one {
+    top: 12%;
+    left: 8%;
+    font-size: 38px;
+}
+
+.hero-decoration-two {
+    bottom: 18%;
+    right: 5%;
+    font-size: 30px;
+}
+
+@media (max-width: 700px) {
+    .hero-image-frame {
+        width: 260px;
+        height: 320px;
+    }
+
+    .hero-art::before {
+        width: 290px;
+        height: 290px;
+    }
+
+    .hero-image-glow {
+        width: 320px;
+        height: 320px;
+    }
+}
+
 
 /* ========================================
    SECTION HEADINGS
